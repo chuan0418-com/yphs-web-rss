@@ -1,5 +1,5 @@
 # 永平高中公告 RSS Feed 使用說明
-# *NOTICE: 本專案之文件皆完全由 Claude.ai 生成*
+***NOTICE: 本專案之文件皆完全由 Claude.ai 生成***
 
 ## 🆕 最新更新 (v2.0)
 
